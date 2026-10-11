@@ -91,7 +91,7 @@ func run() error {
 func releaseVersion(tag string) (string, error) {
 	// Only exact Go-version release tags are supported.
 	if !stableTag.MatchString(tag) {
-		return "", fmt.Errorf("expected a stable PACE tag such as pace1.27.1, got %q", tag)
+		return "", fmt.Errorf("expected a stable PACE tag such as pace1.27.5, got %q", tag)
 	}
 
 	data, err := os.ReadFile("VERSION")
